@@ -1,0 +1,13 @@
+{
+  "name": "herdr-qa-harness",
+  "private": true,
+  "description": "Development-only Chrome harness for the Herdr game",
+  "scripts": {
+    "smoke": "node smoke.js",
+    "qa:m1": "node qa_m1.js",
+    "qa:m34": "node qa_m34.js"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^24.31.0"
+  }
+}
